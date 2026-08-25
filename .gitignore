@@ -1,1 +1,4 @@
 crossplatform.db
+.DS_Store
+flashbackup-source/flashbackup
+flashbackup-source/crossplatform.db
